@@ -1,23 +1,23 @@
+
 owner: lovenjudge-dd
 repo: website-monitor
 
 sites:
   - name: FRFCU
     url: https://myfinancialresources.org/
+
   - name: Luso
     url: https://www.luso-american.com
+
   - name: Massbay
     url: https://www.massbaycu.org/
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
+  baseUrl: /website-monitor
+  name: Client Website Status
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  introTitle: "**Website Monitoring**"
+  introMessage: Live website availability and status, powered by Upptime and GitHub.
   navbar:
     - title: Status
       href: /
