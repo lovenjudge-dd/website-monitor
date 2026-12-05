@@ -4,9 +4,9 @@
     "url": "https://myfinancialresources.org/",
     "icon": "https://icons.duckduckgo.com/ip3/myfinancialresources.org.ico",
     "slug": "frfcu",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -15,7 +15,9 @@
     "timeWeek": 2277,
     "timeMonth": 2277,
     "timeYear": 2277,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-05": 0
+    }
   },
   {
     "name": "Luso",
