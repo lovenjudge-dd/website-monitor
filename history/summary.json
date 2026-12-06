@@ -4,19 +4,20 @@
     "url": "https://myfinancialresources.org/",
     "icon": "https://icons.duckduckgo.com/ip3/myfinancialresources.org.ico",
     "slug": "frfcu",
-    "status": "up",
-    "uptime": "98.68%",
-    "uptimeDay": "92.78%",
-    "uptimeWeek": "98.68%",
-    "uptimeMonth": "98.68%",
-    "uptimeYear": "98.68%",
-    "time": 2403,
-    "timeDay": 2655,
-    "timeWeek": 2403,
-    "timeMonth": 2403,
-    "timeYear": 2403,
+    "status": "down",
+    "uptime": "98.87%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "98.87%",
+    "uptimeMonth": "98.87%",
+    "uptimeYear": "98.87%",
+    "time": 2420,
+    "timeDay": 2572,
+    "timeWeek": 2420,
+    "timeMonth": 2420,
+    "timeYear": 2420,
     "dailyMinutesDown": {
-      "2026-12-05": 104
+      "2026-12-05": 104,
+      "2026-12-06": 0
     }
   },
   {
@@ -30,11 +31,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2474,
-    "timeDay": 3671,
-    "timeWeek": 2474,
-    "timeMonth": 2474,
-    "timeYear": 2474,
+    "time": 2403,
+    "timeDay": 1903,
+    "timeWeek": 2403,
+    "timeMonth": 2403,
+    "timeYear": 2403,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +49,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1314,
-    "timeDay": 1402,
-    "timeWeek": 1314,
-    "timeMonth": 1314,
-    "timeYear": 1314,
+    "time": 1381,
+    "timeDay": 1851,
+    "timeWeek": 1381,
+    "timeMonth": 1381,
+    "timeYear": 1381,
     "dailyMinutesDown": {}
   }
 ]
