@@ -4,20 +4,21 @@
     "url": "https://myfinancialresources.org/",
     "icon": "https://icons.duckduckgo.com/ip3/myfinancialresources.org.ico",
     "slug": "frfcu",
-    "status": "down",
-    "uptime": "98.87%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "98.87%",
-    "uptimeMonth": "98.87%",
-    "uptimeYear": "98.87%",
-    "time": 2420,
-    "timeDay": 2572,
-    "timeWeek": 2420,
-    "timeMonth": 2420,
-    "timeYear": 2420,
+    "status": "up",
+    "uptime": "98.42%",
+    "uptimeDay": "97.05%",
+    "uptimeWeek": "98.42%",
+    "uptimeMonth": "98.42%",
+    "uptimeYear": "98.42%",
+    "time": 2343,
+    "timeDay": 2071,
+    "timeWeek": 2343,
+    "timeMonth": 2343,
+    "timeYear": 2343,
     "dailyMinutesDown": {
       "2026-12-05": 104,
-      "2026-12-06": 0
+      "2026-12-07": 38,
+      "2026-12-06": 4
     }
   },
   {
