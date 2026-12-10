@@ -4,12 +4,12 @@
     "url": "https://myfinancialresources.org/",
     "icon": "https://icons.duckduckgo.com/ip3/myfinancialresources.org.ico",
     "slug": "frfcu",
-    "status": "up",
-    "uptime": "98.93%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "98.97%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "98.55%",
-    "uptimeMonth": "98.93%",
-    "uptimeYear": "98.93%",
+    "uptimeMonth": "98.97%",
+    "uptimeYear": "98.97%",
     "time": 2324,
     "timeDay": 2324,
     "timeWeek": 2271,
@@ -18,7 +18,8 @@
     "dailyMinutesDown": {
       "2026-12-05": 104,
       "2026-12-07": 38,
-      "2026-12-06": 4
+      "2026-12-06": 4,
+      "2026-12-10": 0
     }
   },
   {
@@ -27,11 +28,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.luso-american.com.ico",
     "slug": "luso",
     "status": "up",
-    "uptime": "99.41%",
+    "uptime": "99.44%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.21%",
-    "uptimeMonth": "99.41%",
-    "uptimeYear": "99.41%",
+    "uptimeMonth": "99.44%",
+    "uptimeYear": "99.44%",
     "time": 2394,
     "timeDay": 3181,
     "timeWeek": 2545,
