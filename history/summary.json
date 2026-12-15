@@ -27,20 +27,20 @@
     "url": "https://www.luso-american.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.luso-american.com.ico",
     "slug": "luso",
-    "status": "down",
-    "uptime": "99.16%",
-    "uptimeDay": "93.19%",
-    "uptimeWeek": "98.23%",
-    "uptimeMonth": "99.16%",
-    "uptimeYear": "99.16%",
-    "time": 2603,
-    "timeDay": 3323,
-    "timeWeek": 2697,
-    "timeMonth": 2603,
-    "timeYear": 2603,
+    "status": "up",
+    "uptime": "98.72%",
+    "uptimeDay": "86.44%",
+    "uptimeWeek": "97.27%",
+    "uptimeMonth": "98.72%",
+    "uptimeYear": "98.72%",
+    "time": 2594,
+    "timeDay": 3026,
+    "timeWeek": 2672,
+    "timeMonth": 2594,
+    "timeYear": 2594,
     "dailyMinutesDown": {
       "2026-12-08": 80,
-      "2026-12-15": 98
+      "2026-12-15": 195
     }
   },
   {
