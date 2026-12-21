@@ -32,9 +32,9 @@
     "url": "https://www.luso-american.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.luso-american.com.ico",
     "slug": "luso",
-    "status": "up",
+    "status": "down",
     "uptime": "98.88%",
-    "uptimeDay": "96.15%",
+    "uptimeDay": "96.14%",
     "uptimeWeek": "97.51%",
     "uptimeMonth": "98.88%",
     "uptimeYear": "98.88%",
@@ -46,7 +46,8 @@
     "dailyMinutesDown": {
       "2026-12-08": 80,
       "2026-12-15": 195,
-      "2026-12-20": 55
+      "2026-12-20": 55,
+      "2026-12-21": 0
     }
   },
   {
